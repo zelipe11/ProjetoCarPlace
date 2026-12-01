@@ -61,7 +61,7 @@ dotnet build ProjetoCarPlace.sln
 dotnet publish ProjetoCarPlace -c Release -o artifacts/publish
 ```
 
-Execute a pasta publicada em um servidor com ASP.NET Core 8, por exemplo IIS com Hosting Bundle, ou `dotnet ProjetoCarPlace.dll`. Angular e API são servidos pela mesma aplicação. Configure domínio e HTTPS na hospedagem. Nenhuma publicação externa foi configurada.
+Execute a pasta publicada em um servidor com ASP.NET Core 8, por exemplo IIS com Hosting Bundle, ou `dotnet ProjetoCarPlace.dll`. Angular e API são servidos pela mesma aplicação. Configure domínio e HTTPS na hospedagem.
 
 Com o site executando, teste as rotas e a integração:
 

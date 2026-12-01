@@ -15,7 +15,11 @@
           },
           "configurations": {
             "production": { "outputHashing": "all", "budgets": [{ "type": "initial", "maximumWarning": "500kB", "maximumError": "1MB" }] },
-            "development": { "optimization": false, "extractLicenses": false, "sourceMap": true }
+            "development": { "optimization": false, "extractLicenses": false, "sourceMap": true },
+            "pages": {
+              "outputPath": { "base": "dist/github-pages", "browser": "" },
+              "fileReplacements": [{ "replace": "src/environments/environment.ts", "with": "src/environments/environment.pages.ts" }]
+            }
           },
           "defaultConfiguration": "production"
         },
