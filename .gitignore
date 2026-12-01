@@ -361,3 +361,14 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Arquivos gerados pelo projeto Angular e .NET
+.vs/
+**/bin/
+**/obj/
+**/node_modules/
+**/.angular/
+**/out-tsc/
+ProjetoCarPlace/wwwroot/
+artifacts/
+*.csproj.user

@@ -1,0 +1,27 @@
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<div class="topbar"><div class="container"><span>PROTEÇÃO. TECNOLOGIA. PERSONALIDADE.</span><span>São Caetano do Sul <i></i> Seg–Sex 8h–18h · Sáb 8h–13h</span></div></div>
+<header class="site-header"><div class="container header-inner">
+  <a class="brand" routerLink="/" aria-label="CarPlace Auto Care — início"><img src="images/logo.png" alt="CarPlace Auto Care" width="768" height="491"></a>
+  <button class="menu-toggle" type="button" [attr.aria-expanded]="menuOpen()" aria-controls="main-nav" (click)="menuOpen.set(!menuOpen())"><app-icon [name]="menuOpen() ? 'close' : 'menu'"/><span>{{menuOpen() ? 'Fechar' : 'Menu'}}</span></button>
+  <nav id="main-nav" [class.is-open]="menuOpen()" aria-label="Navegação principal">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}" ariaCurrentWhenActive="page">Início</a>
+    <a routerLink="/servicos" routerLinkActive="active" ariaCurrentWhenActive="page">Serviços</a>
+    <a routerLink="/sobre" routerLinkActive="active" ariaCurrentWhenActive="page">A CarPlace</a>
+    <a routerLink="/galeria" routerLinkActive="active" ariaCurrentWhenActive="page">Nossos trabalhos</a>
+    <a class="button header-contact" routerLink="/contato">Solicitar orçamento</a>
+  </nav>
+</div></header>
+<main id="conteudo" tabindex="-1">
+  @if (content.data()) { <router-outlet/> }
+  @else if (content.failed()) { <section class="section empty-state" role="alert"><h1>Não foi possível<br>carregar o conteúdo.</h1><p>Verifique sua conexão e tente novamente.</p><button class="button primary" (click)="content.load()">Tentar novamente</button></section> }
+  @else { <section class="section empty-state" role="status"><div class="loading-line"></div><p>Preparando sua experiência CarPlace…</p></section> }
+</main>
+<footer class="site-footer"><div class="container footer-main">
+  <div class="footer-brand"><a class="brand" routerLink="/" aria-label="CarPlace — início"><img src="images/logo.png" alt="CarPlace Auto Care" width="768" height="491" loading="lazy"></a><p>Cuidado que protege.<br>Tecnologia que conecta.<br>Estilo que é seu.</p></div>
+  <div><p class="footer-label">EXPLORE</p><a routerLink="/servicos">Nossos serviços</a><a routerLink="/sobre">A CarPlace</a><a routerLink="/galeria">Nossos trabalhos</a><a routerLink="/contato">Fale com a gente</a></div>
+  @if (content.data(); as site) {
+    <div><p class="footer-label">VENHA NOS CONHECER</p><a [href]="site.business.mapsUrl" target="_blank" rel="noopener noreferrer">{{site.business.address}}<br>{{site.business.city}}</a><p class="footer-hours">{{site.business.hours}}<br>{{site.business.saturday}}</p></div>
+    <div><p class="footer-label">VAMOS CONVERSAR</p><a class="footer-phone" href="tel:+551143182661">{{site.business.phone}}</a><a [href]="'mailto:' + site.business.email">{{site.business.email}}</a><a class="footer-whatsapp" [href]="content.whatsapp()" target="_blank" rel="noopener noreferrer"><app-icon name="chat"/> Atendimento pelo WhatsApp</a></div>
+  }
+</div><div class="container footer-bottom"><span>© {{year}} CarPlace Auto Care. Todos os direitos reservados.</span><span>Feito para quem valoriza cada detalhe.</span></div></footer>
+<a class="floating-whatsapp" [href]="content.whatsapp()" target="_blank" rel="noopener noreferrer" aria-label="Conversar com a CarPlace pelo WhatsApp"><app-icon name="chat"/></a>

@@ -1,0 +1,31 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "cli": { "analytics": false },
+  "projects": {
+    "carplace": {
+      "projectType": "application", "root": "", "sourceRoot": "src",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "src/main.ts", "tsConfig": "tsconfig.app.json", "index": "src/index.html",
+            "assets": [{ "glob": "**/*", "input": "public" }], "styles": ["src/styles.scss"],
+            "outputPath": { "base": "../ProjetoCarPlace/wwwroot", "browser": "" }
+          },
+          "configurations": {
+            "production": { "outputHashing": "all", "budgets": [{ "type": "initial", "maximumWarning": "500kB", "maximumError": "1MB" }] },
+            "development": { "optimization": false, "extractLicenses": false, "sourceMap": true }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "options": { "proxyConfig": "proxy.conf.json" },
+          "configurations": { "development": { "buildTarget": "carplace:build:development" } },
+          "defaultConfiguration": "development"
+        }
+      }
+    }
+  }
+}

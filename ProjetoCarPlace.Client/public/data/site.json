@@ -1,0 +1,66 @@
+{
+  "business": {
+    "name": "CarPlace Auto Care", "phone": "(11) 4318-2661", "whatsapp": "551143182661",
+    "email": "contato@carplaceautocare.com.br", "address": "Av. Presidente Kennedy, 2661 — Santa Paula",
+    "city": "São Caetano do Sul — SP", "postalCode": "09561-200",
+    "hours": "Segunda a sexta, das 8h às 18h", "saturday": "Sábado, das 8h às 13h",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CarPlace+Auto+Care+Av+Presidente+Kennedy+2661+Sao+Caetano+do+Sul"
+  },
+  "services": [
+    {
+      "slug": "peliculas", "name": "Películas de proteção solar", "shortName": "Películas automotivas", "category": "Proteção", "icon": "sun",
+      "image": "images/peliculas.png", "alt": "Aplicação de película no vidro de um veículo",
+      "summary": "Mais conforto térmico, privacidade e proteção para acompanhar você em cada trajeto.",
+      "description": "As películas automotivas ajudam a reduzir o calor e o ofuscamento dentro do veículo. Na CarPlace, você conhece as opções disponíveis e escolhe a tecnologia adequada à sua rotina, com orientação da equipe e cuidado na aplicação.",
+      "benefits": ["Conforto térmico no interior do veículo", "Opções de proteção contra raios UV", "Privacidade e acabamento para os vidros", "Aplicação por profissionais especializados"],
+      "note": "Somos Aplicadores Oficiais 3M. Consulte as linhas, características e condições de garantia de cada produto."
+    },
+    {
+      "slug": "ppf", "name": "PPF — proteção de pintura", "shortName": "Proteção de pintura PPF", "category": "Proteção", "icon": "shield",
+      "image": "images/ppf.jpg", "alt": "Película transparente sendo aplicada na pintura automotiva",
+      "summary": "Uma camada de cuidado que preserva a pintura e deixa o visual do seu carro em evidência.",
+      "description": "O Paint Protection Film é uma película transparente que ajuda a proteger a pintura contra riscos superficiais e pequenos impactos do dia a dia. A aplicação pode ser planejada para as áreas de maior exposição ou conforme o projeto do seu veículo.",
+      "benefits": ["Proteção para a pintura original", "Acabamento transparente", "Aplicação em áreas selecionadas", "Cuidado com os detalhes da carroceria"],
+      "note": "A cobertura, a manutenção e a garantia dependem do material e das áreas de aplicação. Converse com a equipe para definir seu projeto."
+    },
+    {
+      "slug": "carplay-android-auto", "name": "Apple CarPlay e Android Auto", "shortName": "CarPlay e Android Auto", "category": "Tecnologia", "icon": "phone",
+      "image": "images/carplay.jpg", "alt": "Tela automotiva com interface de integração para smartphone",
+      "summary": "Seus mapas, músicas e aplicativos favoritos integrados à experiência de dirigir.",
+      "description": "Conecte seu smartphone à central do veículo e tenha acesso a funções compatíveis de navegação, música e comunicação. Avaliamos o sistema original para indicar a interface que faz sentido para o seu carro.",
+      "benefits": ["Integração com smartphones compatíveis", "Navegação na tela do veículo", "Acesso a música e comunicação", "Avaliação da compatibilidade do sistema"],
+      "note": "Recursos e formas de conexão variam conforme o veículo, a interface e o smartphone. Informe modelo e ano no orçamento."
+    },
+    {
+      "slug": "multimidias", "name": "Multimídias digitais", "shortName": "Centrais multimídia", "category": "Tecnologia", "icon": "screen",
+      "image": "images/multimidia.jpg", "alt": "Central multimídia instalada no painel de um carro",
+      "summary": "Tecnologia e conectividade com uma instalação pensada para o painel do seu veículo.",
+      "description": "Modernize seu painel com uma central multimídia que combine entretenimento, navegação e conectividade. Nossa equipe orienta a escolha dos equipamentos e verifica a integração com os recursos do veículo.",
+      "benefits": ["Opções de telas e sistemas", "Entretenimento e conectividade", "Instalação integrada ao painel", "Orientação para escolher o equipamento"],
+      "note": "A disponibilidade de funções depende da central e da compatibilidade com o veículo. Consulte as opções para seu modelo."
+    },
+    {
+      "slug": "envelopamento", "name": "Envelopamento automotivo", "shortName": "Envelopamento", "category": "Personalização", "icon": "layers",
+      "image": "images/envelopamento.jpg", "alt": "Personalização de carroceria com envelopamento automotivo",
+      "summary": "Novas cores, texturas e acabamentos para dar ao seu carro a sua personalidade.",
+      "description": "O envelopamento transforma o visual do carro com uma variedade de cores e acabamentos. Cada projeto começa pela escolha do material e pela avaliação da superfície, para um resultado alinhado à sua ideia.",
+      "benefits": ["Variedade de cores e texturas", "Projetos completos ou em detalhes", "Personalização do visual", "Avaliação da pintura antes da aplicação"],
+      "note": "A condição da pintura influencia a aplicação e a remoção. Os cuidados e a durabilidade variam conforme o material utilizado."
+    },
+    {
+      "slug": "acessorios", "name": "Acessórios automotivos", "shortName": "Acessórios e iluminação", "category": "Tecnologia", "icon": "light",
+      "image": "images/acessorios.jpg", "alt": "Imagem de câmera de ré exibida na central do veículo",
+      "summary": "Soluções de câmera de ré, iluminação e acessórios para facilitar a sua rotina.",
+      "description": "Encontre acessórios que acrescentam praticidade e conforto ao seu veículo. A CarPlace trabalha com câmeras de ré, soluções de iluminação e outros equipamentos, com orientação sobre a compatibilidade e a instalação.",
+      "benefits": ["Câmeras de ré para auxiliar nas manobras", "Opções de iluminação", "Acessórios para conforto e praticidade", "Instalação conforme a compatibilidade"],
+      "note": "Consulte os equipamentos disponíveis e as condições de uso e instalação para seu veículo."
+    }
+  ],
+  "gallery": [
+    { "src": "images/galeria-1.jpeg", "alt": "Chevrolet Camaro amarelo na CarPlace Auto Care", "caption": "Personalidade em cada detalhe", "label": "Chevrolet Camaro" },
+    { "src": "images/galeria-2.jpeg", "alt": "Veículo fotografado na oficina CarPlace", "caption": "Cuidado visto de perto", "label": "Na CarPlace" },
+    { "src": "images/galeria-3.jpeg", "alt": "Registro de veículo no espaço da CarPlace", "caption": "O seu carro, em boas mãos", "label": "Nosso espaço" },
+    { "src": "images/galeria-4.jpeg", "alt": "Detalhes de veículo atendido pela CarPlace", "caption": "Atenção ao acabamento", "label": "Nosso trabalho" },
+    { "src": "images/galeria-5.jpeg", "alt": "Veículo no ambiente de atendimento da CarPlace", "caption": "Paixão pelo universo automotivo", "label": "CarPlace Auto Care" }
+  ]
+}
